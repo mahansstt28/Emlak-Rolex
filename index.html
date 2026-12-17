@@ -1,0 +1,2617 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>املاک ROLEX | املاک و مهندسی ساختمان ROLEX</title>
+
+<meta name="description"
+content="املاک و مهندسی ساختمان ROLEX در تنکابن، روستای سیاورز">
+
+<style>
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:
+        Tahoma,
+        Arial,
+        sans-serif;
+
+    color:#fff;
+
+    background:
+        radial-gradient(
+            circle at 50% 25%,
+            rgba(39,76,47,.35),
+            transparent 42%
+        ),
+        linear-gradient(
+            180deg,
+            #07100a,
+            #0b1c10 45%,
+            #050c07
+        );
+
+    overflow-x:hidden;
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+button,
+input,
+select{
+    font-family:inherit;
+}
+
+
+/* =========================
+   BACKGROUND PATTERN
+========================= */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-2;
+
+    opacity:.13;
+
+    background-image:
+        linear-gradient(
+            45deg,
+            transparent 47%,
+            rgba(205,163,55,.7) 48%,
+            transparent 50%
+        ),
+        linear-gradient(
+            -45deg,
+            transparent 47%,
+            rgba(205,163,55,.7) 48%,
+            transparent 50%
+        );
+
+    background-size:
+        110px 110px;
+
+    pointer-events:none;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header{
+
+    position:fixed;
+
+    top:0;
+    right:0;
+    left:0;
+
+    height:80px;
+
+    z-index:1000;
+
+    background:
+        rgba(3,10,6,.93);
+
+    border-bottom:
+        1px solid
+        rgba(215,173,63,.22);
+
+    backdrop-filter:blur(15px);
+}
+
+
+.header-inner{
+
+    max-width:1450px;
+
+    height:100%;
+
+    margin:auto;
+
+    padding:
+        0 45px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:30px;
+}
+
+
+/* =========================
+   LOGO
+========================= */
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    flex-shrink:0;
+}
+
+
+/* اگر عکس موجود باشد */
+
+.logo-image{
+
+    width:52px;
+
+    height:52px;
+
+    object-fit:contain;
+
+    display:none;
+}
+
+
+/* لوگوی جایگزین */
+
+.logo-fallback{
+
+    width:52px;
+
+    height:52px;
+
+    border:
+        2px solid
+        #d9aa3e;
+
+    border-radius:12px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    position:relative;
+
+    color:#e7bd5a;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    transform:rotate(0deg);
+
+    box-shadow:
+        0 0 18px
+        rgba(218,171,56,.15);
+}
+
+
+.logo-fallback::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:20px;
+
+    height:20px;
+
+    border:
+        3px solid
+        #e7bd5a;
+
+    border-bottom:0;
+
+    transform:
+        rotate(45deg);
+
+    top:8px;
+
+    opacity:.9;
+}
+
+
+.logo-fallback span{
+
+    position:relative;
+
+    z-index:2;
+
+    margin-top:9px;
+}
+
+
+.logo-text{
+
+    font-size:23px;
+
+    font-weight:bold;
+
+    letter-spacing:1px;
+
+    color:#e3b64c;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.nav{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:38px;
+
+    flex:1;
+}
+
+
+.nav a{
+
+    color:#eee;
+
+    font-size:15px;
+
+    position:relative;
+
+    white-space:nowrap;
+
+    transition:.3s;
+}
+
+
+.nav a:hover{
+
+    color:#e2b64b;
+}
+
+
+.nav a.active{
+
+    color:#e2b64b;
+}
+
+
+.nav a.active::after{
+
+    content:"";
+
+    position:absolute;
+
+    right:0;
+    left:0;
+
+    bottom:-12px;
+
+    height:2px;
+
+    background:#d9aa3e;
+}
+
+
+/* =========================
+   PHONE
+========================= */
+
+.header-phone{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:9px;
+
+    color:#e2b64b;
+
+    direction:ltr;
+
+    font-weight:bold;
+
+    white-space:nowrap;
+}
+
+
+.phone-icon{
+
+    font-size:22px;
+}
+
+
+/* =========================
+   MOBILE BUTTON
+========================= */
+
+.menu-btn{
+
+    display:none;
+
+    width:45px;
+
+    height:42px;
+
+    border:
+        1px solid
+        rgba(218,174,62,.4);
+
+    border-radius:8px;
+
+    background:
+        rgba(218,174,62,.08);
+
+    color:#e3b64b;
+
+    font-size:23px;
+
+    cursor:pointer;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+
+    min-height:760px;
+
+    padding:
+        125px 20px 100px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+
+.hero-content{
+
+    max-width:1000px;
+
+    width:100%;
+
+    position:relative;
+
+    z-index:2;
+}
+
+
+/* =========================
+   LOGO HERO
+========================= */
+
+.hero-logo{
+
+    width:290px;
+
+    height:290px;
+
+    margin:
+        0 auto 20px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    position:relative;
+}
+
+
+/* لوگوی جایگزین بزرگ */
+
+.hero-logo-fallback{
+
+    width:235px;
+
+    height:235px;
+
+    border:
+        5px solid
+        #dcae42;
+
+    border-radius:45px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    position:relative;
+
+    color:#e9c15c;
+
+    font-size:58px;
+
+    font-weight:bold;
+
+    box-shadow:
+        0 20px 60px
+        rgba(0,0,0,.5),
+        inset 0 0 35px
+        rgba(218,173,60,.08);
+}
+
+
+.hero-logo-fallback::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:105px;
+
+    height:105px;
+
+    border:
+        8px solid
+        #e5ba55;
+
+    border-bottom:0;
+
+    transform:
+        rotate(45deg);
+
+    top:25px;
+
+    border-radius:15px;
+}
+
+
+.hero-logo-fallback span{
+
+    position:relative;
+
+    z-index:2;
+
+    margin-top:55px;
+}
+
+
+/* =========================
+   HERO TEXT
+========================= */
+
+.hero-title{
+
+    font-size:42px;
+
+    line-height:1.7;
+
+    margin-bottom:10px;
+
+    color:#e7bb54;
+}
+
+
+.hero-subtitle{
+
+    color:#c5cec8;
+
+    font-size:18px;
+
+    line-height:2;
+
+    margin-bottom:30px;
+}
+
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-box{
+
+    max-width:1240px;
+
+    margin:
+        -100px auto 55px;
+
+    position:relative;
+
+    z-index:20;
+
+    padding:
+        25px 30px 28px;
+
+    background:
+        rgba(9,25,15,.92);
+
+    border:
+        1px solid
+        rgba(215,173,62,.25);
+
+    border-radius:20px;
+
+    box-shadow:
+        0 20px 60px
+        rgba(0,0,0,.35);
+
+    backdrop-filter:blur(12px);
+}
+
+
+.search-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(5,1fr)
+        170px;
+
+    gap:15px;
+
+    align-items:end;
+}
+
+
+.field label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-size:13px;
+
+    font-weight:bold;
+}
+
+
+.field input,
+.field select{
+
+    width:100%;
+
+    height:50px;
+
+    padding:
+        0 14px;
+
+    border:
+        1px solid
+        rgba(150,170,155,.25);
+
+    border-radius:10px;
+
+    outline:none;
+
+    background:
+        #101e15;
+
+    color:#ddd;
+
+    font-size:13px;
+}
+
+
+.field input:focus,
+.field select:focus{
+
+    border-color:#d9aa3e;
+}
+
+
+.search-button{
+
+    height:50px;
+
+    border:0;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f0cc6b,
+            #bc8d29
+        );
+
+    color:#171006;
+
+    font-size:15px;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+
+.search-button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 10px 25px
+        rgba(207,162,48,.25);
+}
+
+
+/* =========================
+   FEATURES
+========================= */
+
+.features{
+
+    max-width:1240px;
+
+    margin:
+        0 auto 80px;
+
+    padding:
+        0 20px;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap:22px;
+}
+
+
+.feature{
+
+    min-height:160px;
+
+    padding:25px 20px;
+
+    text-align:center;
+
+    background:
+        rgba(9,27,17,.88);
+
+    border:
+        1px solid
+        rgba(211,169,60,.18);
+
+    border-radius:18px;
+
+    transition:.3s;
+}
+
+
+.feature:hover{
+
+    transform:translateY(-6px);
+
+    border-color:
+        rgba(211,169,60,.5);
+}
+
+
+.feature-icon{
+
+    width:58px;
+
+    height:58px;
+
+    margin:
+        0 auto 12px;
+
+    border:
+        1px solid
+        rgba(221,177,59,.6);
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:#e4b84e;
+
+    font-size:26px;
+}
+
+
+.feature h3{
+
+    font-size:16px;
+
+    margin-bottom:7px;
+}
+
+
+.feature p{
+
+    color:#aebbb3;
+
+    font-size:13px;
+
+    line-height:1.8;
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+.section{
+
+    padding:
+        80px 20px;
+}
+
+
+.container{
+
+    max-width:1240px;
+
+    margin:auto;
+}
+
+
+.gold-title{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:20px;
+
+    color:#e4b84e;
+
+    font-size:32px;
+
+    margin-bottom:40px;
+
+    text-align:center;
+}
+
+
+.gold-title::before,
+.gold-title::after{
+
+    content:"";
+
+    width:90px;
+
+    height:1px;
+
+    background:
+        linear-gradient(
+            to right,
+            transparent,
+            #d5a63a
+        );
+}
+
+
+.gold-title::after{
+
+    background:
+        linear-gradient(
+            to left,
+            transparent,
+            #d5a63a
+        );
+}
+
+
+/* =========================
+   PROPERTY CARDS
+========================= */
+
+.properties{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap:22px;
+}
+
+
+.property{
+
+    overflow:hidden;
+
+    background:
+        rgba(11,28,18,.9);
+
+    border:
+        1px solid
+        rgba(208,167,59,.18);
+
+    border-radius:17px;
+
+    transition:.3s;
+}
+
+
+.property:hover{
+
+    transform:translateY(-7px);
+
+    border-color:
+        rgba(208,167,59,.5);
+}
+
+
+.property-img{
+
+    height:205px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #244735,
+            #101f16
+        );
+
+    font-size:70px;
+}
+
+
+.property-info{
+
+    padding:20px;
+}
+
+
+.property-info h3{
+
+    font-size:17px;
+
+    margin-bottom:7px;
+}
+
+
+.property-info p{
+
+    color:#aab8af;
+
+    font-size:13px;
+
+    line-height:1.8;
+}
+
+
+.property-price{
+
+    margin-top:12px;
+
+    color:#e1b64b;
+
+    font-weight:bold;
+}
+
+
+/* =========================
+   ENGINEERING
+========================= */
+
+.engineering-section{
+
+    background:
+        rgba(4,14,9,.35);
+}
+
+
+.section-header{
+
+    text-align:center;
+
+    margin-bottom:45px;
+}
+
+
+.section-header span{
+
+    color:#d9ac3d;
+
+    font-size:14px;
+}
+
+
+.section-header h2{
+
+    font-size:35px;
+
+    margin:
+        8px 0 10px;
+}
+
+
+.section-header p{
+
+    color:#9faea5;
+
+    font-size:14px;
+}
+
+
+.engineering-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        1fr
+        1fr;
+
+    gap:60px;
+
+    align-items:center;
+}
+
+
+.engineering-text h2{
+
+    color:#e4b84f;
+
+    font-size:34px;
+
+    margin-bottom:18px;
+}
+
+
+.engineering-text p{
+
+    color:#b5c1ba;
+
+    line-height:2;
+
+    margin-bottom:20px;
+}
+
+
+.engineering-list{
+
+    list-style:none;
+}
+
+
+.engineering-list li{
+
+    padding:12px 15px;
+
+    margin-bottom:10px;
+
+    background:
+        rgba(255,255,255,.035);
+
+    border-radius:8px;
+
+    color:#d4dbd7;
+}
+
+
+.engineering-list li::before{
+
+    content:"✓";
+
+    color:#dfb54b;
+
+    margin-left:10px;
+
+    font-weight:bold;
+}
+
+
+.engineering-box{
+
+    min-height:350px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:25px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(213,169,57,.16),
+            transparent 55%
+        ),
+        #0a2114;
+
+    border:
+        1px solid
+        rgba(214,169,58,.25);
+
+    font-size:120px;
+}
+
+
+/* =========================
+   ENGINEERS
+========================= */
+
+.engineers{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(2,1fr);
+
+    gap:25px;
+
+    max-width:800px;
+
+    margin:auto;
+}
+
+
+.engineer{
+
+    padding:35px;
+
+    text-align:center;
+
+    background:
+        rgba(10,30,19,.9);
+
+    border:
+        1px solid
+        rgba(211,169,61,.2);
+
+    border-radius:20px;
+}
+
+
+.engineer-avatar{
+
+    width:80px;
+
+    height:80px;
+
+    margin:
+        0 auto 15px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:38px;
+
+    border:
+        1px solid
+        #d4a73a;
+
+    background:
+        rgba(212,167,57,.08);
+}
+
+
+.engineer h3{
+
+    color:#e4b84f;
+
+    font-size:18px;
+}
+
+
+/* =========================
+   TIPS
+========================= */
+
+.tips{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:20px;
+}
+
+
+.tip{
+
+    padding:25px;
+
+    background:
+        rgba(10,29,18,.85);
+
+    border-right:
+        3px solid
+        #d5a83b;
+
+    border-radius:12px;
+}
+
+
+.tip h3{
+
+    color:#e3b64b;
+
+    margin-bottom:8px;
+}
+
+
+.tip p{
+
+    color:#aebbb3;
+
+    font-size:13px;
+
+    line-height:2;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact{
+
+    text-align:center;
+
+    padding:
+        90px 20px;
+
+    background:
+        rgba(4,14,9,.6);
+
+    border-top:
+        1px solid
+        rgba(210,168,59,.15);
+}
+
+
+.contact h2{
+
+    font-size:35px;
+
+    margin-bottom:12px;
+}
+
+
+.contact p{
+
+    color:#aab8af;
+
+    margin-bottom:25px;
+}
+
+
+.contact-number{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:
+        14px 28px;
+
+    border-radius:10px;
+
+    background:
+        rgba(214,169,58,.07);
+
+    border:
+        1px solid
+        rgba(214,169,58,.3);
+
+    color:#e4b84e;
+
+    direction:ltr;
+
+    font-weight:bold;
+
+    margin-bottom:20px;
+}
+
+
+.contact-button{
+
+    display:inline-block;
+
+    padding:
+        13px 28px;
+
+    border-radius:9px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #edc565,
+            #bc8d29
+        );
+
+    color:#111;
+
+    font-weight:bold;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer{
+
+    padding:
+        35px 20px;
+
+    text-align:center;
+
+    background:#030a06;
+
+    border-top:
+        1px solid
+        rgba(215,173,61,.15);
+
+    color:#7f8e85;
+
+    font-size:13px;
+
+    line-height:2;
+}
+
+
+.footer strong{
+
+    color:#dfb54b;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media(max-width:1100px){
+
+    .header-inner{
+
+        padding:
+            0 25px;
+    }
+
+
+    .nav{
+
+        gap:20px;
+    }
+
+
+    .nav a{
+
+        font-size:13px;
+    }
+
+
+    .search-grid{
+
+        grid-template-columns:
+            repeat(3,1fr);
+    }
+
+
+    .search-button{
+
+        grid-column:
+            span 3;
+    }
+
+
+    .features{
+
+        grid-template-columns:
+            repeat(2,1fr);
+    }
+
+
+    .properties{
+
+        grid-template-columns:
+            repeat(2,1fr);
+    }
+
+
+    .tips{
+
+        grid-template-columns:
+            repeat(2,1fr);
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:800px){
+
+    .header{
+
+        height:70px;
+    }
+
+
+    .header-inner{
+
+        height:70px;
+
+        padding:
+            0 15px;
+    }
+
+
+    .logo-image{
+
+        width:43px;
+
+        height:43px;
+    }
+
+
+    .logo-fallback{
+
+        width:43px;
+
+        height:43px;
+
+        font-size:18px;
+    }
+
+
+    .logo-text{
+
+        font-size:18px;
+    }
+
+
+    .nav{
+
+        display:none;
+
+        position:absolute;
+
+        top:70px;
+
+        right:0;
+
+        left:0;
+
+        padding:20px;
+
+        background:
+            rgba(3,11,6,.98);
+
+        border-bottom:
+            1px solid
+            rgba(213,169,58,.25);
+
+        flex-direction:column;
+
+        gap:18px;
+    }
+
+
+    .nav.show{
+
+        display:flex;
+    }
+
+
+    .nav a{
+
+        font-size:15px;
+    }
+
+
+    .nav a.active::after{
+
+        display:none;
+    }
+
+
+    .header-phone{
+
+        display:none;
+    }
+
+
+    .menu-btn{
+
+        display:block;
+    }
+
+
+    .hero{
+
+        min-height:700px;
+
+        padding:
+            105px 15px 70px;
+    }
+
+
+    .hero-logo{
+
+        width:220px;
+
+        height:220px;
+    }
+
+
+    .hero-logo-fallback{
+
+        width:180px;
+
+        height:180px;
+
+        font-size:45px;
+
+        border-width:4px;
+    }
+
+
+    .hero-logo-fallback::before{
+
+        width:80px;
+
+        height:80px;
+
+        border-width:6px;
+
+        top:20px;
+    }
+
+
+    .hero-title{
+
+        font-size:28px;
+    }
+
+
+    .hero-subtitle{
+
+        font-size:14px;
+    }
+
+
+    .search-box{
+
+        margin:
+            -60px 15px 45px;
+
+        padding:20px;
+    }
+
+
+    .search-grid{
+
+        grid-template-columns:1fr;
+    }
+
+
+    .search-button{
+
+        grid-column:auto;
+    }
+
+
+    .features{
+
+        grid-template-columns:
+            1fr 1fr;
+
+        padding:
+            0 15px;
+
+        gap:12px;
+    }
+
+
+    .feature{
+
+        min-height:145px;
+
+        padding:
+            20px 12px;
+    }
+
+
+    .feature h3{
+
+        font-size:14px;
+    }
+
+
+    .feature p{
+
+        font-size:12px;
+    }
+
+
+    .section{
+
+        padding:
+            65px 15px;
+    }
+
+
+    .gold-title{
+
+        font-size:25px;
+
+        gap:10px;
+    }
+
+
+    .gold-title::before,
+    .gold-title::after{
+
+        width:45px;
+    }
+
+
+    .properties{
+
+        grid-template-columns:1fr;
+    }
+
+
+    .engineering-grid{
+
+        grid-template-columns:1fr;
+
+        gap:30px;
+    }
+
+
+    .engineering-text h2{
+
+        font-size:29px;
+    }
+
+
+    .engineering-box{
+
+        min-height:250px;
+
+        font-size:90px;
+    }
+
+
+    .engineers{
+
+        grid-template-columns:1fr;
+    }
+
+
+    .tips{
+
+        grid-template-columns:1fr;
+    }
+
+
+    .contact h2{
+
+        font-size:28px;
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media(max-width:480px){
+
+    .logo-text{
+
+        font-size:16px;
+    }
+
+
+    .hero{
+
+        min-height:650px;
+    }
+
+
+    .hero-logo{
+
+        width:190px;
+
+        height:190px;
+    }
+
+
+    .hero-logo-fallback{
+
+        width:155px;
+
+        height:155px;
+    }
+
+
+    .hero-title{
+
+        font-size:24px;
+
+        line-height:1.8;
+    }
+
+
+    .hero-subtitle{
+
+        font-size:13px;
+    }
+
+
+    .features{
+
+        grid-template-columns:1fr;
+    }
+
+
+    .feature{
+
+        min-height:auto;
+
+        padding:22px;
+    }
+
+
+    .section-header h2{
+
+        font-size:27px;
+    }
+
+
+    .contact-number{
+
+        font-size:14px;
+
+        padding:
+            12px 18px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="header">
+
+<div class="header-inner">
+
+
+    <a
+        href="#home"
+        class="logo"
+    >
+
+        <!--
+        اگر بعداً لوگو را آپلود کردی،
+        اسمش را logo.png بگذار و این تگ را فعال کن:
+        
+        <img src="logo.png" class="logo-image" alt="ROLEX">
+        -->
+
+        <div class="logo-fallback">
+            <span>R</span>
+        </div>
+
+        <span class="logo-text">
+            ROLEX
+        </span>
+
+    </a>
+
+
+    <nav
+        class="nav"
+        id="nav"
+    >
+
+        <a
+            href="#home"
+            class="active"
+        >
+            صفحه اصلی
+        </a>
+
+        <a href="#properties">
+            خرید
+        </a>
+
+        <a href="#properties">
+            فروش
+        </a>
+
+        <a href="#properties">
+            اجاره
+        </a>
+
+        <a href="#engineering">
+            پروژه‌ها
+        </a>
+
+        <a href="#about">
+            درباره ما
+        </a>
+
+        <a href="#contact">
+            تماس با ما
+        </a>
+
+    </nav>
+
+
+    <a
+        href="tel:09393911410"
+        class="header-phone"
+    >
+
+        <span class="phone-icon">
+            ☎
+        </span>
+
+        0935 529 8313
+
+    </a>
+
+
+    <button
+        class="menu-btn"
+        onclick="toggleMenu()"
+    >
+        ☰
+    </button>
+
+
+</div>
+
+</header>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section
+    class="hero"
+    id="home"
+>
+
+<div class="hero-content">
+
+
+    <div class="hero-logo">
+
+        <!--
+        این لوگو بدون هیچ عکس خارجی کار می‌کند.
+        -->
+
+        <div class="hero-logo-fallback">
+            <span>R</span>
+        </div>
+
+    </div>
+
+
+    <h1 class="hero-title">
+
+        معتبر، حرفه‌ای، متفاوت
+
+    </h1>
+
+
+    <p class="hero-subtitle">
+
+        املاک و مهندسی ساختمان ROLEX،
+        همراه مطمئن شما در خرید،
+        فروش و اجاره ملک
+
+    </p>
+
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SEARCH
+===================================================== -->
+
+<div class="search-box">
+
+<div class="search-grid">
+
+
+    <div class="field">
+
+        <label>
+            نوع ملک
+        </label>
+
+        <select>
+
+            <option>همه</option>
+
+            <option>خانه</option>
+
+            <option>ویلا</option>
+
+            <option>آپارتمان</option>
+
+            <option>زمین</option>
+
+        </select>
+
+    </div>
+
+
+    <div class="field">
+
+        <label>
+            نوع معامله
+        </label>
+
+        <select>
+
+            <option>همه</option>
+
+            <option>خرید</option>
+
+            <option>فروش</option>
+
+            <option>اجاره</option>
+
+        </select>
+
+    </div>
+
+
+    <div class="field">
+
+        <label>
+            شهر
+        </label>
+
+        <select>
+
+            <option>همه</option>
+
+            <option>تنکابن</option>
+
+            <option>سیاورز</option>
+
+        </select>
+
+    </div>
+
+
+    <div class="field">
+
+        <label>
+            حداقل قیمت
+        </label>
+
+        <input
+            type="text"
+            placeholder="تومان"
+        >
+
+    </div>
+
+
+    <div class="field">
+
+        <label>
+            حداکثر قیمت
+        </label>
+
+        <input
+            type="text"
+            placeholder="تومان"
+        >
+
+    </div>
+
+
+    <button
+        class="search-button"
+        onclick="searchProperty()"
+    >
+
+        🔍 جستجو
+
+    </button>
+
+
+</div>
+
+</div>
+
+
+
+<!-- =====================================================
+     FEATURES
+===================================================== -->
+
+<section class="features">
+
+
+    <div class="feature">
+
+        <div class="feature-icon">
+            🛡
+        </div>
+
+        <h3>
+            معامله امن و مطمئن
+        </h3>
+
+        <p>
+            با قرارداد رسمی و شفاف
+        </p>
+
+    </div>
+
+
+    <div class="feature">
+
+        <div class="feature-icon">
+            🎧
+        </div>
+
+        <h3>
+            مشاوره تخصصی رایگان
+        </h3>
+
+        <p>
+            پاسخگوی نیازهای شما هستیم
+        </p>
+
+    </div>
+
+
+    <div class="feature">
+
+        <div class="feature-icon">
+            🏠
+        </div>
+
+        <h3>
+            تنوع بالای املاک
+        </h3>
+
+        <p>
+            از آپارتمان تا ویلا
+        </p>
+
+    </div>
+
+
+    <div class="feature">
+
+        <div class="feature-icon">
+            ◷
+        </div>
+
+        <h3>
+            پشتیبانی سریع
+        </h3>
+
+        <p>
+            در سریع‌ترین زمان ممکن
+        </p>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     PROPERTIES
+===================================================== -->
+
+<section
+    class="section"
+    id="properties"
+>
+
+<div class="container">
+
+
+    <h2 class="gold-title">
+        املاک ویژه
+    </h2>
+
+
+    <div class="properties">
+
+
+        <article class="property">
+
+            <div class="property-img">
+                🏡
+            </div>
+
+            <div class="property-info">
+
+                <h3>
+                    ویلای مدرن
+                </h3>
+
+                <p>
+                    نمونه آگهی ویلای مدرن
+                    در منطقه تنکابن
+                </p>
+
+                <div class="property-price">
+                    تماس بگیرید
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <article class="property">
+
+            <div class="property-img">
+                🏠
+            </div>
+
+            <div class="property-info">
+
+                <h3>
+                    خانه ویلایی
+                </h3>
+
+                <p>
+                    نمونه آگهی خانه ویلایی
+                    با موقعیت مناسب
+                </p>
+
+                <div class="property-price">
+                    تماس بگیرید
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <article class="property">
+
+            <div class="property-img">
+                🌲
+            </div>
+
+            <div class="property-info">
+
+                <h3>
+                    ویلای جنگلی
+                </h3>
+
+                <p>
+                    نمونه آگهی ملک
+                    در محیطی سرسبز
+                </p>
+
+                <div class="property-price">
+                    تماس بگیرید
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <article class="property">
+
+            <div class="property-img">
+                🏘
+            </div>
+
+            <div class="property-info">
+
+                <h3>
+                    آپارتمان
+                </h3>
+
+                <p>
+                    نمونه آگهی آپارتمان
+                    در محدوده تنکابن
+                </p>
+
+                <div class="property-price">
+                    تماس بگیرید
+                </div>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     ENGINEERING
+===================================================== -->
+
+<section
+    class="section engineering-section"
+    id="engineering"
+>
+
+<div class="container">
+
+
+    <div class="section-header">
+
+        <span>
+            ROLEX ENGINEERING
+        </span>
+
+        <h2>
+            املاک و مهندسی ساختمان ROLEX
+        </h2>
+
+        <p>
+            دانش مهندسی، تجربه اجرایی و کیفیت
+        </p>
+
+    </div>
+
+
+    <div class="engineering-grid">
+
+
+        <div class="engineering-text">
+
+            <h2>
+                نکات مهندسی ساختمان
+            </h2>
+
+            <p>
+                در این بخش مطالب آموزشی
+                و نکات مهم مهندسی ساختمان
+                قرار می‌گیرد.
+            </p>
+
+
+            <ul class="engineering-list">
+
+                <li>
+                    بررسی کیفیت مصالح ساختمانی
+                </li>
+
+                <li>
+                    رعایت اصول ایمنی پروژه
+                </li>
+
+                <li>
+                    کنترل کیفیت اجرای ساختمان
+                </li>
+
+                <li>
+                    بررسی نقشه‌های معماری و سازه
+                </li>
+
+                <li>
+                    توجه به عایق‌کاری ساختمان
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <div class="engineering-box">
+
+            🏗️
+
+        </div>
+
+
+    </div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     ENGINEERS
+===================================================== -->
+
+<section
+    class="section"
+    id="about"
+>
+
+<div class="container">
+
+
+    <div class="section-header">
+
+        <span>
+            تیم ROLEX
+        </span>
+
+        <h2>
+            مهندسان مجموعه
+        </h2>
+
+        <p>
+            اعضای تیم مهندسی ROLEX
+        </p>
+
+    </div>
+
+
+    <div class="engineers">
+
+
+        <div class="engineer">
+
+            <div class="engineer-avatar">
+                👷
+            </div>
+
+            <h3>
+                عبدالله سیدی
+            </h3>
+
+        </div>
+
+
+        <div class="engineer">
+
+            <div class="engineer-avatar">
+                👷
+            </div>
+
+            <h3>
+                اسماعیل صیدی
+            </h3>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     ENGINEERING TIPS
+===================================================== -->
+
+<section class="section">
+
+<div class="container">
+
+
+    <div class="section-header">
+
+        <span>
+            آموزش مهندسی
+        </span>
+
+        <h2>
+            نکات مهم ساختمان
+        </h2>
+
+        <p>
+            مطالب کوتاه و کاربردی مهندسی
+        </p>
+
+    </div>
+
+
+    <div class="tips">
+
+
+        <div class="tip">
+
+            <h3>
+                کیفیت بتن
+            </h3>
+
+            <p>
+                کیفیت بتن و اجرای صحیح آن
+                تأثیر زیادی در عملکرد سازه دارد.
+            </p>
+
+        </div>
+
+
+        <div class="tip">
+
+            <h3>
+                کنترل ترک‌ها
+            </h3>
+
+            <p>
+                ترک‌های غیرعادی ساختمان
+                باید توسط متخصص بررسی شوند.
+            </p>
+
+        </div>
+
+
+        <div class="tip">
+
+            <h3>
+                عایق‌کاری
+            </h3>
+
+            <p>
+                عایق‌کاری مناسب می‌تواند
+                باعث کاهش اتلاف انرژی شود.
+            </p>
+
+        </div>
+
+
+        <div class="tip">
+
+            <h3>
+                ایمنی کارگاه
+            </h3>
+
+            <p>
+                رعایت نکات ایمنی در تمام
+                مراحل اجرای پروژه ضروری است.
+            </p>
+
+        </div>
+
+
+        <div class="tip">
+
+            <h3>
+                نقشه اجرایی
+            </h3>
+
+            <p>
+                قبل از شروع عملیات ساختمانی
+                نقشه‌ها باید بررسی شوند.
+            </p>
+
+        </div>
+
+
+        <div class="tip">
+
+            <h3>
+                کیفیت مصالح
+            </h3>
+
+            <p>
+                استفاده از مصالح استاندارد
+                در کیفیت نهایی ساختمان اهمیت دارد.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section
+    class="contact"
+    id="contact"
+>
+
+<h2>
+    با املاک ROLEX در تماس باشید
+</h2>
+
+<p>
+    تنکابن، روستای سیاورز
+</p>
+
+
+<a
+    href="tel:09393911410"
+    class="contact-number"
+>
+
+    ☎
+
+    0935 529 8313
+
+</a>
+
+<br>
+
+
+<a
+    href="tel:09393911410"
+    class="contact-button"
+>
+
+    تماس با ما
+
+</a>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+    <strong>
+        املاک ROLEX
+    </strong>
+
+    <br>
+
+    املاک و مهندسی ساختمان ROLEX
+
+    <br>
+
+    تنکابن - روستای سیاورز
+
+    <br>
+
+    0935 529 8313
+
+    <br><br>
+
+    © 2026 تمامی حقوق محفوظ است.
+
+</footer>
+
+
+
+<script>
+
+/* =========================
+   MOBILE MENU
+========================= */
+
+function toggleMenu(){
+
+    const nav =
+        document.getElementById("nav");
+
+    nav.classList.toggle("show");
+
+}
+
+
+/* =========================
+   CLOSE MOBILE MENU
+========================= */
+
+document
+    .querySelectorAll(".nav a")
+    .forEach(function(link){
+
+        link.addEventListener(
+            "click",
+            function(){
+
+                document
+                    .getElementById("nav")
+                    .classList
+                    .remove("show");
+
+            }
+        );
+
+    });
+
+
+/* =========================
+   SEARCH
+========================= */
+
+function searchProperty(){
+
+    alert(
+        "جستجو انجام شد. آگهی‌های موجود نمایش داده می‌شوند."
+    );
+
+}
+
+</script>
+
+
+</body>
+
+</html>
